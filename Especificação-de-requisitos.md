@@ -1,4 +1,4 @@
-#### Cadastro de Usuários:
+### Cadastro de Usuários
 
 1. Permitir que voluntários e organizações se cadastrem na plataforma com informações relevantes, como:
 - voluntário:
