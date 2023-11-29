@@ -121,3 +121,5 @@ Desenvolver uma interface intuitiva e amigável, acessível em dispositivos móv
 ## 3. Análise e Relatórios
 
 Integrar ferramentas para coletar dados e gerar relatórios sobre o uso da plataforma, métricas de engajamento, sucesso dos projetos, etc., para melhorias contínuas. Ex: google analytics
+
+[⬆️ Ir para o topo](https://github.com/gi-flor/colabora-docs/wiki/Especifica%C3%A7%C3%A3o-de-requisitos#1-cadastros)
