@@ -85,6 +85,10 @@ Implementar um mecanismo de pesquisa avançada para que empresas e voluntários 
 ### Avaliações e Feedback:
 Permitir que voluntários e organizações avaliem uns aos outros após a conclusão do projeto, e que seja visível publicamente no perfil de ambos.
 
+## Suporte ao usuário
+
+Disponibilizar suporte ao usuário para resolver problemas, responder a perguntas e oferecer assistência sempre que necessário.
+
 # Requisitos não funcionais
 
 ### Segurança e Privacidade
