@@ -1,5 +1,6 @@
-## Onboarding
+# Onboarding
 
+## Cadastros
 ### Cadastro de Usuários
 
 1. Permitir que voluntários e organizações se cadastrem na plataforma com informações relevantes, como:
@@ -20,10 +21,12 @@
 
 - organização:
 
-  - após finalização do cadastro, será feito uma análise dos dados para liberação do acesso.
+  - após finalização do cadastro, será feito uma análise dos dados para liberação do acesso
+
+3. Após finalização do cadastro, será enviado um email de confirmação.
 
 ### Cadastro complementar
-Será possível completar o cadastro com informações adicionais que podem potencializar a qualificação do perfil, como:
+Será possível posteriormente completar o cadastro com informações adicionais que podem potencializar a qualificação do perfil, como:
 
 - voluntário:
   - Áreas de Interesse e habilidades (educação, saúde, esporte, idiomas...)
@@ -37,8 +40,16 @@ Será possível completar o cadastro com informações adicionais que podem pote
   - Requisitos ou restrições para voluntários (restrições de idade, habilidade especificas ...)
   - Localização e abrangências geográficas áreas geográficas onde a organização opera ou onde são necessários voluntários.
 
-## Área logada
+## Login 
+Será possível realizar o login com:
+- email
+- senha
+- opção de "eu sou":
+  - voluntário
+  - organização
 
+# Área logada
+## Lista de usuários
 ### Sistema de Busca e Filtros
 
 Implementar um mecanismo de pesquisa avançada para que empresas e voluntários possam encontrar uns aos outros com base em critérios como: 
@@ -49,13 +60,28 @@ Implementar um mecanismo de pesquisa avançada para que empresas e voluntários 
 
 ### Matchmaking (correspondência)
 
-Desenvolver um algoritmo de matchmaking para conectar empresas/ONGs com voluntários com base em seus perfis, interesses e necessidades.
+1. Desenvolver um algoritmo de matchmaking para conectar empresas/ONGs com voluntários com base em seus perfis, interesses e necessidades.
+2. Exibir perfis com maior correspondência no topo
 
-### Perfil
+## Perfil
+### Gerenciamento de perfis
 1. Possibilitar que os usuários possam visualizar perfis uns dos outros e indicar interesse mútuo.
+
 2. Possibilitar que os usuários possam editar e adicionar informações relevantes aos seus perfis, como:
 - foto
 - localização
 - descrição 
 - contatos
 - todas as informações do cadastro complementar
+
+### Gerenciamento de Projetos
+- Uma área para empresas/ONGs postarem em seus perfis detalhes dos projetos de voluntariado disponíveis, incluindo:
+  - descrição
+  - localização
+  - requisitos específicos
+  - número de voluntários necessários
+
+- Ferramentas para acompanhar progressos: monitorar as atividades de voluntários e poder gerar relatórios para acompanhar o impacto social e eficácia das iniciativas.
+
+### Avaliações e Feedback:
+Permitir que voluntários e organizações avaliem uns aos outros após a conclusão do projeto, e que seja visível publicamente no perfil de ambos.
