@@ -1,4 +1,4 @@
-# Onboarding
+# Requisitos funcionais
 
 ## Cadastros
 ### Cadastro de Usuários
@@ -48,7 +48,6 @@ Será possível realizar o login com:
   - voluntário
   - organização
 
-# Área logada
 ## Lista de usuários
 ### Sistema de Busca e Filtros
 
@@ -85,3 +84,18 @@ Implementar um mecanismo de pesquisa avançada para que empresas e voluntários 
 
 ### Avaliações e Feedback:
 Permitir que voluntários e organizações avaliem uns aos outros após a conclusão do projeto, e que seja visível publicamente no perfil de ambos.
+
+# Requisitos não funcionais
+
+### Segurança e Privacidade
+
+1. Implementar medidas de segurança robustas para proteger informações pessoais e garantir a segurança dos usuários.
+2. Estabelecer políticas claras de privacidade e termos de uso.
+
+### Interface Amigável e Responsiva
+
+Desenvolver uma interface intuitiva e amigável, acessível em dispositivos móveis e desktops, para facilitar a navegação e uso da plataforma.
+
+### Análise e Relatórios
+
+Integrar ferramentas para coletar dados e gerar relatórios sobre o uso da plataforma, métricas de engajamento, sucesso dos projetos, etc., para melhorias contínuas. Ex: google analytics
