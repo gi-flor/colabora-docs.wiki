@@ -85,9 +85,21 @@ Implementar um mecanismo de pesquisa avançada para que empresas e voluntários 
 ### Avaliações e Feedback:
 Permitir que voluntários e organizações avaliem uns aos outros após a conclusão do projeto, e que seja visível publicamente no perfil de ambos.
 
+## Incentivos e recompensas
+Conceder reconhecimento e recompensas para os voluntários mais envolvidos, como: 
+
+- Certificados ou comprovantes de participação: concedidos ao término das atividades como voluntário, validando o engajamento e a contribuição.
+- Distintivos de reconhecimento: visíveis nos perfis dos voluntários na plataforma, evidenciando seu comprometimento e participação.
+- Sistema de pontuações ou níveis: Baseado nas atividades realizadas, oferecendo uma forma de reconhecer e premiar o envolvimento crescente.
+- E-mails de agradecimento: Envio de mensagens personalizadas, expressando gratidão pelo comprometimento demonstrado.
+
 ## Suporte ao usuário
 
-Disponibilizar suporte ao usuário para resolver problemas, responder a perguntas e oferecer assistência sempre que necessário.
+Disponibilizar suporte ao usuário para resolver problemas, responder a perguntas e oferecer assistência:
+- suporte tecnico via:
+  - email
+  - whatsapp 
+- canal de denúncias
 
 # Requisitos não funcionais
 
