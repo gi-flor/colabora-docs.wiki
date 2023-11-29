@@ -1,3 +1,5 @@
+## Onboarding
+
 ### Cadastro de Usuários
 
 1. Permitir que voluntários e organizações se cadastrem na plataforma com informações relevantes, como:
@@ -27,7 +29,6 @@ Será possível completar o cadastro com informações adicionais que podem pote
   - Áreas de Interesse e habilidades (educação, saúde, esporte, idiomas...)
   - Disponibilidade 
   - Experiências anteriores como voluntário
-  - Descrição
 
 - organização:
   - Missão e objetivos, descrição
@@ -35,3 +36,26 @@ Será possível completar o cadastro com informações adicionais que podem pote
   - Necessidades de voluntários: descrição das atividades para as quais a organização precisa de voluntários. Habilidades especificas necessárias para o voluntário na organização
   - Requisitos ou restrições para voluntários (restrições de idade, habilidade especificas ...)
   - Localização e abrangências geográficas áreas geográficas onde a organização opera ou onde são necessários voluntários.
+
+## Área logada
+
+### Sistema de Busca e Filtros
+
+Implementar um mecanismo de pesquisa avançada para que empresas e voluntários possam encontrar uns aos outros com base em critérios como: 
+- localização 
+- tipo de trabalho voluntário 
+- habilidades específicas necessárias 
+- disponibilidade
+
+### Matchmaking (correspondência)
+
+Desenvolver um algoritmo de matchmaking para conectar empresas/ONGs com voluntários com base em seus perfis, interesses e necessidades.
+
+### Perfil
+1. Possibilitar que os usuários possam visualizar perfis uns dos outros e indicar interesse mútuo.
+2. Possibilitar que os usuários possam editar e adicionar informações relevantes aos seus perfis, como:
+- foto
+- localização
+- descrição 
+- contatos
+- todas as informações do cadastro complementar
