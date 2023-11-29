@@ -1,7 +1,8 @@
 # Requisitos funcionais
 
-## Cadastros
-### Cadastro de Usuários
+## 1. Cadastros
+
+### 1.1 Cadastro de Usuários
 
 1. Permitir que voluntários e organizações se cadastrem na plataforma com informações relevantes, como:
 - voluntário:
@@ -25,7 +26,8 @@
 
 3. Após finalização do cadastro, será enviado um email de confirmação.
 
-### Cadastro complementar
+### 1.2 Cadastro complementar
+
 Será possível posteriormente completar o cadastro com informações adicionais que podem potencializar a qualificação do perfil, como:
 
 - voluntário:
@@ -40,7 +42,8 @@ Será possível posteriormente completar o cadastro com informações adicionais
   - Requisitos ou restrições para voluntários (restrições de idade, habilidade especificas ...)
   - Localização e abrangências geográficas áreas geográficas onde a organização opera ou onde são necessários voluntários.
 
-## Login 
+## 2. Login 
+
 Será possível realizar o login com:
 - email
 - senha
@@ -48,8 +51,9 @@ Será possível realizar o login com:
   - voluntário
   - organização
 
-## Lista de usuários
-### Sistema de Busca e Filtros
+## 3. Lista de usuários
+
+### 3.1 Sistema de Busca e Filtros
 
 Implementar um mecanismo de pesquisa avançada para que empresas e voluntários possam encontrar uns aos outros com base em critérios como: 
 - localização 
@@ -57,13 +61,15 @@ Implementar um mecanismo de pesquisa avançada para que empresas e voluntários 
 - habilidades específicas necessárias 
 - disponibilidade
 
-### Matchmaking (correspondência)
+### 3.2 Matchmaking (correspondência)
 
 1. Desenvolver um algoritmo de matchmaking para conectar empresas/ONGs com voluntários com base em seus perfis, interesses e necessidades.
 2. Exibir perfis com maior correspondência no topo
 
-## Perfil
-### Gerenciamento de perfis
+## 4. Perfil
+
+### 4.1 Gerenciamento de perfis
+
 1. Possibilitar que os usuários possam visualizar perfis uns dos outros e indicar interesse mútuo.
 
 2. Possibilitar que os usuários possam editar e adicionar informações relevantes aos seus perfis, como:
@@ -73,7 +79,7 @@ Implementar um mecanismo de pesquisa avançada para que empresas e voluntários 
 - contatos
 - todas as informações do cadastro complementar
 
-### Gerenciamento de Projetos
+### 4.2 Gerenciamento de Projetos
 - Uma área para empresas/ONGs postarem em seus perfis detalhes dos projetos de voluntariado disponíveis, incluindo:
   - descrição
   - localização
@@ -82,10 +88,10 @@ Implementar um mecanismo de pesquisa avançada para que empresas e voluntários 
 
 - Ferramentas para acompanhar progressos: monitorar as atividades de voluntários e poder gerar relatórios para acompanhar o impacto social e eficácia das iniciativas.
 
-### Avaliações e Feedback:
+### 4.3 Avaliações e Feedback:
 Permitir que voluntários e organizações avaliem uns aos outros após a conclusão do projeto, e que seja visível publicamente no perfil de ambos.
 
-## Incentivos e recompensas
+## 5. Incentivos e recompensas
 Conceder reconhecimento e recompensas para os voluntários mais envolvidos, como: 
 
 - Certificados ou comprovantes de participação: concedidos ao término das atividades como voluntário, validando o engajamento e a contribuição.
@@ -93,7 +99,7 @@ Conceder reconhecimento e recompensas para os voluntários mais envolvidos, como
 - Sistema de pontuações ou níveis: Baseado nas atividades realizadas, oferecendo uma forma de reconhecer e premiar o envolvimento crescente.
 - E-mails de agradecimento: Envio de mensagens personalizadas, expressando gratidão pelo comprometimento demonstrado.
 
-## Suporte ao usuário
+## 6. Suporte ao usuário
 
 Disponibilizar suporte ao usuário para resolver problemas, responder a perguntas e oferecer assistência:
 - suporte tecnico via:
@@ -103,15 +109,15 @@ Disponibilizar suporte ao usuário para resolver problemas, responder a pergunta
 
 # Requisitos não funcionais
 
-## Segurança e Privacidade
+## 1. Segurança e Privacidade
 
 1. Implementar medidas de segurança robustas para proteger informações pessoais e garantir a segurança dos usuários.
 2. Estabelecer políticas claras de privacidade e termos de uso.
 
-## Interface Amigável e Responsiva
+## 2. Interface Amigável e Responsiva
 
 Desenvolver uma interface intuitiva e amigável, acessível em dispositivos móveis e desktops, para facilitar a navegação e uso da plataforma.
 
-## Análise e Relatórios
+## 3. Análise e Relatórios
 
 Integrar ferramentas para coletar dados e gerar relatórios sobre o uso da plataforma, métricas de engajamento, sucesso dos projetos, etc., para melhorias contínuas. Ex: google analytics
