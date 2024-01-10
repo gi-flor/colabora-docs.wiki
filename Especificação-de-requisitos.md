@@ -105,7 +105,7 @@ Disponibilizar suporte ao usuário para resolver problemas, responder a pergunta
 - suporte tecnico via:
   - email
   - whatsapp 
-- canal de denúncias
+- canal de denúncias: espaço para relatar situações de emergência e problemas de má conduta entre usuários.
 
 # Requisitos não funcionais
 
