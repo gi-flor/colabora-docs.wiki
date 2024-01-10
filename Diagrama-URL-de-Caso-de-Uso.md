@@ -1,4 +1,5 @@
-O objetivo deste diagrama é proporcionar uma visão mais abrangente das principais funcionalidades do sistema.
+### O diagrama 
+O objetivo é proporcionar uma visão mais abrangente das principais funcionalidades do sistema.
 
 ![image](https://github.com/gi-flor/colabora-docs/assets/122797963/effc9a6a-c820-4a30-b383-4d8bb383554a)
 
