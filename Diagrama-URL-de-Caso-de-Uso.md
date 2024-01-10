@@ -1,7 +1,7 @@
 ### O diagrama 
 O objetivo é proporcionar uma visão mais abrangente das principais funcionalidades do sistema.
 
-![image](https://github.com/gi-flor/colabora-docs/assets/122797963/effc9a6a-c820-4a30-b383-4d8bb383554a)
+![image](https://github.com/gi-flor/colabora-docs/assets/122797963/b4bf1a01-dd83-435b-b806-0147c7f8a0ff)
 
 ### Requisitos funcionais
 - O usuário deve se cadastrar na plataforma para acessar o conteúdo da aplicação; O cadastro deve ser de pessoa física ou jurídica;
